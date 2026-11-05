@@ -7,6 +7,11 @@ For human instructions see `README.md`.
 - `issues/2026-03/` — Issue #1, March 2026.
 - `issues/2026-04/` — Issue #2, April 2026.
 - `issues/2026-05/` — Issue #3, May 2026.
+- `issues/2026-06/` — Issue #4, June 2026.
+- `issues/2026-07/` — Issue #5, July 2026.
+- `issues/2026-08/` — Issue #6, August 2026 (live 14 Sep, WP 34091).
+- `issues/2026-09/` — Issue #7, September 2026 (live 14 Oct, WP 34211).
+- `issues/2026-10/` — Issue #8, October 2026. Stages 00–05 done 2026-11-04/05; WP draft 34249, Piotr publishes 2026-11-05. `06_post_publish` pending.
 
 ## How to Start a New Issue
 
