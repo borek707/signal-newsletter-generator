@@ -1,0 +1,7 @@
+- **[How fresh must an agent's data be before it acts?](https://www.kai-waehner.de/blog/2026/11/27/converged-database-versus-lakehouse-platform-ai-agents/)** Decide which reads need the last committed write and which can tolerate replication lag.
+- **[Reddit's Kafka brokers kept calling old pod IPs.](https://www.reddit.com/r/RedditEng/comments/1xnu8t4/one_more_nine_kafka_availability_during_rolling/)** Rolling restarts exposed JVM and Kubernetes DNS caching.
+- **[Akka 26.11 removes deprecated APIs.](https://doc.akka.io/reference/release-notes/2026-11-20-akka-26.11-released.html)** Check dependencies, Scala version and BOM before upgrading.
+- **[LLM4S 1.0 draws a stability boundary for Scala agents.](https://llm4s.org/news/2026/11/25/llm4s-1.0.0/)** Seven modules now carry its compatibility promise.
+- **[Kafka deployments need a JDK exposure check.](https://kafka.apache.org/blog/2026/11/19/mitigating-cve-2026-114938-java4shell-in-apache-kafka-deployments/)** A November advisory covers brokers, Connect, Streams and clients.
+- **[A restarted Akka agent could receive an old model result.](https://doc.akka.io/reference/release-notes/runtime/1.7.7.html)** Runtime 1.7.7 fixes the race.
+- **[Deterministic simulation makes rare distributed failures repeatable.](https://martinfowler.com/articles/deterministic-simulation-testing.html)** A Java article and repository show the method.

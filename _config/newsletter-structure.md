@@ -74,7 +74,9 @@ Skip:
 
 Synthesis from real articles/blogs. Never fake Reddit/HN quotes. Attribute every quote: `[Source](link) synthesizes: "quote"`.
 
-Deduplication rule: if a topic appears in Debate or Trenches, it does NOT appear in Community Voice.
+Deduplication rule: if a topic appears in Debate or Trenches, it does NOT appear in Community Voice. Judge duplication by the specific event, mechanism, and reader takeaway, not by a shared company or project name. Distinct fixes from the same project may appear in different sections when they teach different lessons.
+
+**Approved selection is an editorial constraint.** Once the user approves the issue's section lineup, preserve its stories through drafting and review. A reviewer may correct claims, links, structure, and wording, but must not silently replace an approved story to satisfy deduplication or improve variety. Record a proposed replacement and its reason in review notes for the user's decision before changing the lineup.
 
 ### 8. In the Know
 
