@@ -69,8 +69,6 @@ Graph runtime, checkpointers, human review and run queue remain Experimental; me
 
 **[Akka Runtime 1.7.7](https://doc.akka.io/reference/release-notes/runtime/1.7.7.html)** fixes an autonomous-agent race: a late result from an earlier model call could disturb the current call after a ledger write failure or restart.
 
-**[Akka Runtime 1.7.6](https://doc.akka.io/reference/release-notes/runtime/1.7.6.html)** corrects timestamp-based eventing. A consumer or view no longer receives an entity's full history when it starts from a configured timestamp, and clearing offsets respects that timestamp.
-
 **[Temporal Standalone Nexus Operations](https://temporal.io/blog/standalone-nexus-operations)** entered public preview on 1 November. A Java service can call a durable operation without creating a caller workflow. Check preview API limits before adopting it.
 
 ---
@@ -101,7 +99,6 @@ Scalac builds high-throughput systems in Scala, Java, and Rust; SIGNAL is the fi
 - [LLM4S 1.0 announcement](https://llm4s.org/news/2026/11/25/llm4s-1.0.0/)
 - [LLM4S compatibility policy](https://llm4s.org/reference/compatibility-policy)
 - [Akka Runtime 1.7.7](https://doc.akka.io/reference/release-notes/runtime/1.7.7.html)
-- [Akka Runtime 1.7.6](https://doc.akka.io/reference/release-notes/runtime/1.7.6.html)
 - [Temporal, Standalone Nexus Operations](https://temporal.io/blog/standalone-nexus-operations)
 - [Loïc Ortola, Building a reliable AI agent with OSCAR](https://temporal.io/blog/building-a-reliable-ai-agent-with-oscar)
 - [Unmesh Joshi, Deterministic Simulation Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)

@@ -1,4 +1,4 @@
-# SIGNAL #9 selection · approved 1 December 2026
+# SIGNAL #9 selection · approved 1 December 2026, In the Know shortened after review
 
 Theme: how distributed backends keep their promises when an AI agent acts on replicated data, Kafka restarts, or a JVM dependency changes underneath them.
 
@@ -19,8 +19,9 @@ Reddit's Kafka rolling restarts on Kubernetes. This is a first-party incident in
 ## In the Know
 
 - Akka Runtime 1.7.7 discards late model results after ledger failure or restart. [Source](https://doc.akka.io/reference/release-notes/runtime/1.7.7.html)
-- Akka Runtime 1.7.6 corrects timestamp-based eventing and offset reset behavior. [Source](https://doc.akka.io/reference/release-notes/runtime/1.7.6.html)
 - Temporal Standalone Nexus Operations entered public preview on Nov 1. [Source](https://temporal.io/blog/standalone-nexus-operations)
+
+The reader chose two short In the Know items after review. Akka Runtime 1.7.6 remains a researched candidate but is omitted from this issue to avoid repeating Akka three times.
 
 ## Resources
 
