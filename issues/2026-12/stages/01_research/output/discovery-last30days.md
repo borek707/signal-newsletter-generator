@@ -48,3 +48,38 @@ These are leads only. None of them has been checked against the primary source y
 ## Next
 
 Run the full source sweep per `_config/sources.md` (newsletters, engineering blogs, Kafka dev list), then write the research brief.
+
+## Second Exa pass, 2026-12-31 (14 searches, published from 2026-11-28)
+
+Leads only, not verified. Dates are Exa publication dates.
+
+### Hooks with the most pull
+
+- **Akka 2.9.1 relicensed to Apache 2.0 on 2026-12-18.** A Pekko issue (#4105, 2026-12-16) plans to port useful changes once that happens. Pekko 2.1.0 announced 2026-12-26. Check the date and scope on akka.io. Note that VirtusLab's "Akka to Pekko migration" post (2026-12-16) is from a competitor, so do not feature it.
+- **The PocketOS story keeps spreading:** a coding agent deleted a production database and its backups in nine seconds. Write-ups dated 08.12 to 27.12 (harden.run, agentweek "Replit to PocketOS", Ship It Weekly podcast). Find the original postmortem.
+- **Runaway agent spend:** claude-code issue #119320 (2026-12-21) reports 47 subagents and 2,571 model calls that used up a weekly allowance in 48 minutes. A dev.to post (2026-12-28) covers "$78K Codex 826-thread blowout", which is a secondary source. A LinkedIn post (2026-12-20) describes two production agents stuck talking to each other for 11 days, with no source given.
+- **Agents doing JVM migrations at scale:** WealthNabi moved 70 Java/Spring apps in 5 months (2026-12-11). A DOU post says 170+ MRs in two days moved 70+ bank services to Java 25 (2026-12-11). Mintra worked on a 2M-line Java monolith with Claude Code: indexer v2 was rolled back and v3 is in production (shippedbyagents, 2026-12-10). The rollback is the Trenches angle.
+- **IBM has stopped selling Event Automation and is moving users to Confluent** (The Inference, 2026-12-15). A renewal checklist for Kafka customers appeared 2026-12-17.
+
+### Engineering blogs (primary sources)
+
+- Discord, "Shed the Load: how Discord sheds the right traffic when things go wrong", 2026-12-17.
+- Uber, "How Uber validates failover resilience in production", 2026-12-03. Also workload authentication (12-15) and service-to-service authorization (12-18).
+- Netflix, "From nine hours to one" (ML on the catalog), 2026-12-28.
+- Cloudflare, TEPD disaggregation for multimodal LLMs, 2026-12-23. A Medium post says Cloudflare "spent two hours fighting an attacker that did not exist" (2026-12-07). Find Cloudflare's own postmortem.
+
+### JVM
+
+- JDK 28 is in rampdown, with a value classes heads-up on quality-discuss (2026-12-08). JEP 401 Value Objects (Preview) is targeted to JDK 28. Inside Java Newscast #118 "Everything Great in JDK 28" (2026-12-05).
+- Virtual threads in production: after JEP 491 the HikariCP pool becomes the ceiling (dev.to 12-20). Also "100,000 virtual threads, one dead database" (Medium 12-31) and "4x throughput, then the service froze" (Medium 12-07). These are Medium/dev.to posts, so find a primary case.
+- ZIO 2.2.0 released 2026-12-31.
+
+### Outages and security
+
+- GitHub: an outage on 2026-12-10, "12 incidents in December" and a move to Azure (nacionale). There is also a CI/CD Actions flaw fix (The Hacker News, 2026-12-31). The November availability report came out 2026-12-10.
+- MCP CVEs in December: an SDK OAuth flaw, MCP Inspector RCE (adversa 12-11), one-click account takeovers through MCP OAuth (Salt, 12-01), and UI-TARS CVE-2026-81735 left unpatched (CSA, 12-30).
+
+### Debate material
+
+- "Postgres did our Kafka's job for two years, here's the day it stopped" (Medium 12-05), against "Postgres is probably enough for your background queue" (dev.to 12-29). Avo, "Five weeks, no downtime, 2.4x faster" (12-22): check what they migrated.
+- Jepsen: no new analysis in December (latest are ParticleDB 31.10 and Orkes Conductor 20.10). Jepsen 0.3.17 released 12-29.
