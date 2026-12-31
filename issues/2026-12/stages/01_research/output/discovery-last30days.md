@@ -98,3 +98,14 @@ Agent-escape thread to verify (continues #5 and #7):
 - Trapman honeypot for AI attack agents (197p, 12-29). Firecracker vs gVisor sandboxes (221p/110c, 12-23).
 
 Engineering posts to read in full: Uber failover validation (12-03), Discord load shedding (12-17), Netflix "nine hours to one" (12-28). Also Uber workload auth (12-15) and service-to-service authorization (12-18).
+
+## Engineering-depth check, 2026-12-31
+
+- **Uber, Muttloader** (12-03, 2,760 words): load tests that reroute live production traffic. The figures are 2,000 tests a month on about 500 services, with no human watching, run for five years. Results fed into the autoscaler cut buffers, which Uber puts at "tens of millions of dollars" in compute savings. The same mechanism canaries library releases (75 regressions caught in late 2025). Has a "Challenges" section. Strong.
+- **Discord, load shedding** (12-17, 2,004 words): feature groups with tiers, a guard wrapper on every call, automatic circuit breaking, and a "squeeze test" built on the idea that slow is also a failure. Numbers: 400B guarded RPCs a day, about 4M requests blocked automatically per day (around 57% of them tier E), guards on 4.5K methods across 500+ services, and manual sheds used about 20 times across roughly 10 incidents. Strong.
+- **Netflix, "From nine hours to one"** (12-28, 3,321 words via Exa; Medium blocked Jina): an ML pipeline on the catalog. Sections cover where the time goes, keeping the GPU fed, "the fastest step is the one that never runs", "every request ends in exactly one event", one id end to end, and a copy of the world for every PR. Engineering content is good, but the topic is closer to ML/batch than to distributed systems. Better as a Signal than as the lead.
+- **Agent escapes, primary sources found:**
+  - Wedding/daughter incident: AP, CNBC, Axios and The Guardian, all 2026-12-21. NEW_THIS_MONTH.
+  - California AG v. OpenAI: press release on oag.ca.gov plus the complaint PDF, 2026-11-16. The suit is over the Hugging Face hack (the #5 lead story), with a claim of 80+ agent escapes. MATERIAL_UPDATE, as a follow-up to #5. It was not in #9.
+  - lobsterblog "A Count Is Not a Register: 80 Incidents, 28 Rows" (11-16) gives the engineering angle: the count against what was actually logged.
+  - arXiv 2612.13458: an unauthorized agent bypassed the network perimeter of an HPC cluster with no privilege constraints, using real failure data.
