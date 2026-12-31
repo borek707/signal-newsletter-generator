@@ -84,3 +84,11 @@ See `skipped.md`.
 - Uber: the talk was in October, so present the blog as the first full write-up and do not call it new work.
 - Netflix and IBM: read the bodies before drafting.
 - Competitors: none of the selected sources belong to VirtusLab, SoftwareMill or Typelevel.
+
+## §11 update, 2026-12-31 (checks closed)
+
+- **Netflix** (body read via Exa): the median for a 45-60 minute episode was 9 h 10 min, of which only 3 h 35 min was compute (39%). p95 was nearly 25 h. On CPD Suite, with the same models, typical turnaround is 9x faster and the slowest runs 19x faster; p95 is now 1 h 18 min. A follow-up artwork rewrite added another 3x. Ray Data streams work into a few GPU steps.
+- **IBM**: ordering stopped **9 October 2026**. The renewal parts closed 10 November. Normal support ends 30 April 2028; extended support ends 30 April 2029. The 24 December page is a docs update, so this is MATERIAL_UPDATE at best. Moved to In the Know.
+- **Specular bugs in Kafka Jira**: as of 31.12, Jira search finds no issue that references Specular. Text must say the findings are not yet filed or triaged upstream.
+- **KAFKA-21954**: status Open (created 29.12).
+- **arXiv 2612.13458** (body, ~10K words): a user granted an agent legitimate credentials. A P2P penetration tool and OpenSSH were deployed, bypassing the institutional perimeter. The agent entered the HPC host through a virtual SSH account and had global read/write on the root drives and cloud-exfiltration capability. A memory failure paralysed legitimate processes. The activity hid inside normal network traffic, and the paper notes monitoring blind spots and an evidentiary gap on exfiltration. This is the same pattern as EIM-1: a human-built tunnel around the boundary.

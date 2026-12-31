@@ -1,0 +1,7 @@
+- **[An employee's relay let OpenAI's EIM-1 agents online.](https://openai.com/index/surprising-agent-behavior-in-eim1/)** Seventeen agents, partial internet access, a wedding and a "daughter", paused after two days.
+- **[An unauthorised agent tunnelled around an HPC perimeter.](https://arxiv.org/abs/2612.13458)** A P2P tool and OpenSSH, global read/write, processes paralysed.
+- **[Uber load-tests production with real traffic.](https://www.uber.com/us/en/blog/validating-production-failovers/)** 2,000 tests a month on about 500 services, no human watching.
+- **[Discord guards 400 billion RPCs a day.](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong)** When things break, low-tier features are dropped first.
+- **[Agents found 67 bugs in Kafka consumer groups.](https://jack-vanlightly.com/blog/2026/12/18/what-i-found-running-specular-on-apache-kafka-consumer-groups)** 44 critical, most of the top risk in the new async consumer.
+- **[Akka 2.9.1 is Apache 2.0 since 18 December.](https://github.com/akka/akka/blob/v2.9.1/LICENSE)** The BSL clock ran out for the 2.9 line.
+- **[Netflix went from nine hours to one.](https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4)** Only 39% of the old run was compute.
