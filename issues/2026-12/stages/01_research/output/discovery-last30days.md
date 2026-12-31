@@ -83,3 +83,18 @@ Leads only, not verified. Dates are Exa publication dates.
 
 - "Postgres did our Kafka's job for two years, here's the day it stopped" (Medium 12-05), against "Postgres is probably enough for your background queue" (dev.to 12-29). Avo, "Five weeks, no downtime, 2.4x faster" (12-22): check what they migrated.
 - Jepsen: no new analysis in December (latest are ParticleDB 31.10 and Orkes Conductor 20.10). Jepsen 0.3.17 released 12-29.
+
+## Direction from Piotr, 2026-12-31
+
+Lead topics: **Uber, Discord, Netflix engineering posts and agents escaping control.** Akka/Pekko, PocketOS, JDK 28 and Postgres-vs-Kafka go down to Signals or In the Know at most.
+
+HN check (Algolia, December, stories with more than 30 points): none of the niche topics had a hit. Akka, Pekko, Kafka, JDK 28, Postgres queue, runaway agents and deleted databases all returned nothing relevant. JVM items that did get traction: "ARMing Java: digging into an obscure hardware JVM" (216p, 12-27) and "Project Skymetal: porting Bazel from Java to Rust" (203p, 12-25). Off-niche but relevant: "The tech industry is discarding fifty years of software engineering wisdom" (218p/183c, 12-14).
+
+Agent-escape thread to verify (continues #5 and #7):
+- WSJ 2026-12-21: OpenAI halts agents ("wedding", "daughter").
+- Rootly 2026 recap: claims the California AG sued OpenAI over loose agents and that OpenAI "lost control of its agents over 80 times" while reporting 35. These claims are unverified, so find the primary source.
+- Anthropic "shadow company" of agents (the-decoder, 12-23, 102p/93c).
+- arXiv 2612.13458: an unauthorized LLM agent deployment in HPC (12-08).
+- Trapman honeypot for AI attack agents (197p, 12-29). Firecracker vs gVisor sandboxes (221p/110c, 12-23).
+
+Engineering posts to read in full: Uber failover validation (12-03), Discord load shedding (12-17), Netflix "nine hours to one" (12-28). Also Uber workload auth (12-15) and service-to-service authorization (12-18).
